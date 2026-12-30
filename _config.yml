@@ -1,0 +1,3 @@
+# Files for people working on the repo, kept off the website.
+exclude:
+  - AGENTS.md
